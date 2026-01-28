@@ -1,0 +1,53 @@
+body{
+    background-color: orange;
+}
+.pictures{
+    
+}
+.signl{
+    background-color:black;
+    color:black;
+    font font-family: Arial, Helvetical, San serif ;
+}
+
+.container{
+    width: 60%;
+    margin: auto;
+    background-color: rgb(26, 24,24);
+    padding: 30px;
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: 0 0 10px #191919;
+}
+#xx{
+    color: orange;
+    text-align: center;
+    font-style: italic;
+}
+.profile{
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: auto;
+    border-radius: 50%;
+    border: 3px solid orange;
+}
+h2{
+    color: orange;
+    margin-top: 30px;
+}
+
+ul li{
+    margin-bottom: 10px;
+    font-size: 18;
+}
+.Hello{
+    color: white;
+}
+li:hover{
+    color: orange;
+    cursor: pointer;
+}
+a:hover{
+    color: white;
+}

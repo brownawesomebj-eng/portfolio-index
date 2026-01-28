@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+/* Variables */
+:root{
+    --primary: blue;
+    --secondary: white;
+    --hover: grey;
+}
+body{
+    
+    background-image: url(pictures/purple.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.black{
+    color: black;
+    padding: 50px;
+    box-sizing: border-box;
+    box-shadow: 50px;
+}
+a:hover{
+    color:white;
+}

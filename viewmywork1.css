@@ -1,0 +1,107 @@
+body {
+    background-color: blue;
+    margin: 0;
+    padding: 40px 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hi {
+    color: orange;
+    font-size: 4rem;
+    margin-bottom: 40px;
+    text-shadow: 4px 4px 0px rgba(0,0,0,0.2);
+}
+
+/* Container for future projects */
+.container {
+    perspective: 1000px; /* Essential for 3D effects */
+}
+
+.card1 {
+    width: 300px;
+    background-color: antiquewhite;
+    padding: 10px;
+    border-radius: 4px;
+    box-shadow: 15px 15px 0px orange;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+}
+
+/* Hover Interaction: Lift and Glow */
+.card1:hover {
+    transform: translateY(-15px) rotateX(5deg);
+    box-shadow: 25px 25px 0px #ffcc00; /* Brighter orange on hover */
+}
+
+.img-wrapper {
+    overflow: hidden;
+    border-radius: 2px;
+}
+
+.img1 {
+    width: 100%;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.card1:hover .img1 {
+    transform: scale(1.1); /* Zooms into the photo slightly */
+}
+
+.card-content {
+    padding: 20px 10px;
+    text-align: center;
+}
+
+.badge {
+    display: block;
+    font-size: 0.8rem;
+    color: #555;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+/* Making the link look like a tactile button */
+.black-button {
+    text-decoration: none;
+    background-color: #000;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 0; /* Keep it sharp */
+    font-size: 0.9rem;
+    transition: background 0.3s ease;
+}
+
+.black-button:hover {
+    background-color: orange;
+    color: blue;
+}
+
+.description {
+    color: white;
+    max-width: 500px;
+    text-align: center;
+    margin-top: 60px;
+    font-weight: lighter;
+    line-height: 1.5;
+}
+
+.navigation {
+    margin-top: 40px;
+}
+
+.prev-link {
+    color: orange;
+    text-decoration: none;
+    border-bottom: 2px solid orange;
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+.prev-link:hover {
+    color: white;
+    border-color: white;
+}
